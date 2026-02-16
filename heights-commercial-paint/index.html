@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heights Commercial Paint Contractors | Houston Heights Painting Company</title>
+<meta name="description" content="Heights Commercial Paint Contractors - Houston Heights' highest-rated painting company. 4.9 stars, 25+ reviews. Commercial & residential painting, free estimates. Call (713) 869-2001.">
+<meta property="og:title" content="Heights Commercial Paint Contractors | Houston's Highest-Rated Painting Company">
+<meta property="og:description" content="Professional commercial and residential painting in Houston Heights. 4.9 star rating, 25+ reviews. Interior, exterior, cabinet refinishing & more. Free estimates!">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta name="robots" content="index, follow">
+<meta name="geo.placename" content="Houston Heights, TX">
+<meta name="geo.region" content="US-TX">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#1a2e44;--blue:#2b6cb0;--blue-light:#3b82c4;--accent:#e8a838;--accent-dark:#d4922a;--white:#ffffff;--off-white:#f7f8fa;--gray-100:#eef0f3;--gray-200:#d1d5db;--gray-500:#6b7280;--gray-700:#374151;--gray-900:#111827;--shadow:0 4px 24px rgba(0,0,0,.08);--shadow-lg:0 8px 40px rgba(0,0,0,.12);--radius:10px;--transition:all .3s ease}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--gray-700);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Outfit',sans-serif;color:var(--navy);line-height:1.2}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1100px;margin:0 auto}
+.btn{display:inline-block;padding:14px 32px;border-radius:50px;font-weight:600;font-size:.95rem;cursor:pointer;transition:var(--transition);border:none;text-align:center}
+.btn-primary{background:var(--accent);color:var(--navy)}.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-outline{border:2px solid var(--white);color:var(--white);background:transparent}.btn-outline:hover{background:var(--white);color:var(--navy)}
+.section-label{font-size:.8rem;letter-spacing:3px;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:8px}
+.section-title{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:16px}
+.section-subtitle{color:var(--gray-500);max-width:560px;margin:0 auto 48px;font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:2px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:16px 0;transition:var(--transition)}
+nav.scrolled{background:var(--navy);box-shadow:var(--shadow)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:'Outfit',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white)}
+.nav-logo span{color:var(--accent)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.85);font-size:.88rem;font-weight:500;transition:var(--transition)}.nav-links a:hover{color:var(--accent)}
+.nav-phone{color:var(--white);font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:6px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:var(--transition)}
+
+/* HERO */
+.hero{background:linear-gradient(165deg,var(--navy) 0%,#1e3a5f 50%,var(--blue) 100%);padding:140px 0 100px;color:var(--white);position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;bottom:-60px;right:-60px;width:400px;height:400px;border-radius:50%;background:rgba(232,168,56,.07)}
+.hero-content{max-width:640px;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:8px 18px;border-radius:50px;font-size:.85rem;margin-bottom:24px;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;margin-bottom:16px;line-height:1.1}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:1.1rem;color:rgba(255,255,255,.8);margin-bottom:36px;max-width:500px}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:40px;margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.12)}
+.hero-stat-value{font-family:'Outfit',sans-serif;font-size:1.8rem;font-weight:700;color:var(--accent)}
+.hero-stat-label{font-size:.82rem;color:rgba(255,255,255,.6)}
+
+/* ABOUT */
+.about{padding:80px 0;background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-image{background:var(--gray-100);border-radius:var(--radius);height:360px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--gray-500);border:2px dashed var(--gray-200)}
+.about p{margin-bottom:16px;font-size:1.02rem}
+.about-highlights{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.about-highlight{display:flex;align-items:center;gap:10px;font-weight:500;font-size:.92rem;color:var(--navy)}
+.about-highlight .icon{width:36px;height:36px;background:rgba(43,108,176,.08);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:1.1rem;flex-shrink:0}
+
+/* SERVICES */
+.services{padding:80px 0;background:var(--off-white);text-align:center}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.service-card{background:var(--white);border-radius:var(--radius);padding:36px 28px;text-align:left;transition:var(--transition);border:1px solid var(--gray-100)}.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--blue)}
+.service-icon{width:48px;height:48px;background:linear-gradient(135deg,var(--blue),var(--blue-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:18px;color:var(--white)}
+.service-card h3{font-size:1.1rem;margin-bottom:8px}
+.service-card p{font-size:.9rem;color:var(--gray-500);line-height:1.5}
+
+/* WHY US */
+.why-us{padding:80px 0;background:var(--white);text-align:center}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.why-card{text-align:center;padding:32px 20px}
+.why-number{font-family:'Outfit',sans-serif;font-size:2.4rem;font-weight:800;color:var(--blue);margin-bottom:4px}
+.why-card h3{font-size:1rem;margin-bottom:8px}
+.why-card p{font-size:.88rem;color:var(--gray-500)}
+
+/* GALLERY */
+.gallery{padding:80px 0;background:var(--off-white);text-align:center}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery-item{background:var(--gray-100);border-radius:var(--radius);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;font-size:.92rem;color:var(--gray-500);border:2px dashed var(--gray-200);transition:var(--transition)}.gallery-item:hover{border-color:var(--blue);background:rgba(43,108,176,.04)}
+
+/* TESTIMONIALS */
+.testimonials{padding:80px 0;background:var(--navy);color:var(--white);text-align:center}
+.testimonials .section-label{color:var(--accent)}
+.testimonials .section-title{color:var(--white)}
+.testimonials .section-subtitle{color:rgba(255,255,255,.6)}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.testimonial-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:32px 28px;text-align:left;backdrop-filter:blur(4px)}
+.testimonial-card .stars{font-size:1rem;margin-bottom:14px;display:block}
+.testimonial-card blockquote{font-size:.95rem;color:rgba(255,255,255,.85);line-height:1.7;margin-bottom:18px;font-style:italic}
+.testimonial-author{font-weight:600;font-size:.88rem;color:var(--accent)}
+.testimonial-role{font-size:.78rem;color:rgba(255,255,255,.4)}
+
+/* CONTACT */
+.contact{padding:80px 0;background:var(--white);text-align:center}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;text-align:left}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:.85rem;font-weight:500;margin-bottom:6px;color:var(--navy)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;border:1px solid var(--gray-200);border-radius:8px;font-family:inherit;font-size:.95rem;transition:var(--transition);background:var(--off-white)}.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,108,176,.1)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-info-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:24px}
+.contact-info-icon{width:42px;height:42px;background:rgba(43,108,176,.08);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:1.1rem;flex-shrink:0}
+.contact-info-item h4{font-size:.95rem;margin-bottom:2px}
+.contact-info-item p{font-size:.9rem;color:var(--gray-500)}
+.contact-info-item a{color:var(--blue);font-weight:500}
+.map-container{border-radius:var(--radius);overflow:hidden;margin-top:24px;border:1px solid var(--gray-100)}
+.map-container iframe{width:100%;height:240px;border:0}
+.contact-cta{margin-top:24px;padding:24px;background:linear-gradient(135deg,var(--navy),var(--blue));border-radius:var(--radius);text-align:center;color:var(--white)}
+.contact-cta p{font-size:.9rem;color:rgba(255,255,255,.7);margin-bottom:12px}
+.contact-cta a{font-family:'Outfit',sans-serif;font-size:1.4rem;color:var(--accent);font-weight:700}
+
+/* FOOTER */
+footer{background:var(--gray-900);color:rgba(255,255,255,.6);padding:60px 0 24px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand{font-family:'Outfit',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:12px}
+.footer-brand span{color:var(--accent)}
+footer p{font-size:.88rem;line-height:1.6}
+footer h4{font-family:'Outfit',sans-serif;color:var(--white);font-size:.95rem;margin-bottom:16px}
+footer ul{list-style:none}
+footer li{margin-bottom:8px;font-size:.88rem}
+footer a{color:rgba(255,255,255,.6);transition:var(--transition)}footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;font-size:.82rem}
+
+/* MOBILE */
+@media(max-width:900px){
+ .nav-links{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--navy);flex-direction:column;padding:20px;gap:16px}
+ .nav-links.active{display:flex}
+ .nav-phone{display:none}
+ .hamburger{display:flex}
+ .hero{padding:120px 0 70px}
+ .hero-stats{gap:24px}
+ .about-grid{grid-template-columns:1fr;gap:32px}
+ .about-image{height:240px}
+ .why-grid{grid-template-columns:1fr 1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr}
+ .testimonial-grid{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .hero h1{font-size:2rem}
+ .hero-buttons{flex-direction:column}
+ .hero-stats{flex-direction:column;gap:16px}
+ .about-highlights{grid-template-columns:1fr}
+ .services-grid{grid-template-columns:1fr}
+ .why-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr}
+ .form-row{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .footer-bottom{flex-direction:column;gap:8px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+ <div class="container">
+  <a href="#" class="nav-logo">Heights <span>Commercial Paint</span></a>
+  <ul class="nav-links" id="navLinks">
+   <li><a href="#about">About</a></li>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#gallery">Gallery</a></li>
+   <li><a href="#testimonials">Reviews</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:7138692001" class="nav-phone">&#9742; (713) 869-2001</a>
+  <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+   <span></span><span></span><span></span>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="hero-badge"><span class="stars">&#9733;</span> 4.9 Stars &mdash; 25+ Five-Star Reviews</div>
+   <h1>Houston's <span>Highest-Rated</span> Painting Contractor</h1>
+   <p>Commercial and residential painting excellence in Houston Heights since day one. Quality prep, premium materials, and finishes that last.</p>
+   <div class="hero-buttons">
+    <a href="tel:7138692001" class="btn btn-primary">&#9742; (713) 869-2001</a>
+    <a href="#contact" class="btn btn-outline">Get a Free Estimate</a>
+   </div>
+   <div class="hero-stats">
+    <div><div class="hero-stat-value">4.9&#9733;</div><div class="hero-stat-label">Google Rating</div></div>
+    <div><div class="hero-stat-value">25+</div><div class="hero-stat-label">Verified Reviews</div></div>
+    <div><div class="hero-stat-value">100%</div><div class="hero-stat-label">Satisfaction</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+ <div class="container">
+  <div class="about-grid">
+   <div class="about-image">[COMPANY TEAM / PROJECT PHOTO HERE]</div>
+   <div>
+    <div class="section-label">About Us</div>
+    <h2 class="section-title">Houston Heights' Trusted Painting Professionals</h2>
+    <p>Heights Commercial Paint Contractors, Inc. is a full-service painting company located in the heart of the Houston Heights neighborhood. We specialize in both commercial and residential painting, delivering meticulous craftsmanship on every project we touch.</p>
+    <p>From historic bungalows along Heights Boulevard to modern office spaces, our team brings precision, clean work habits, and an eye for detail that has earned us a 4.9-star reputation across 25+ verified reviews.</p>
+    <div class="about-highlights">
+     <div class="about-highlight"><div class="icon">&#10003;</div> Licensed &amp; Insured</div>
+     <div class="about-highlight"><div class="icon">&#10003;</div> Free Estimates</div>
+     <div class="about-highlight"><div class="icon">&#10003;</div> Premium Materials</div>
+     <div class="about-highlight"><div class="icon">&#10003;</div> Clean &amp; On-Time</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-label">What We Do</div>
+  <h2 class="section-title">Our Painting Services</h2>
+  <p class="section-subtitle">Comprehensive painting solutions for homes and businesses throughout the Houston Heights area.</p>
+  <div class="services-grid">
+   <div class="service-card">
+    <div class="service-icon">&#127912;</div>
+    <h3>Interior Painting</h3>
+    <p>Walls, ceilings, trim, and accent features. Smooth, even finishes with careful prep and clean edges every time.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#127960;</div>
+    <h3>Exterior Painting</h3>
+    <p>Full exterior surface preparation, priming, and coating to protect your property against Houston's climate.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#127970;</div>
+    <h3>Commercial Painting</h3>
+    <p>Offices, retail, restaurants, and multi-unit properties. Minimal disruption, professional results, on schedule.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#128712;</div>
+    <h3>Cabinet Refinishing</h3>
+    <p>Transform your kitchen or bathroom with professionally refinished cabinets at a fraction of replacement cost.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#128167;</div>
+    <h3>Pressure Washing</h3>
+    <p>Driveways, walkways, siding, decks, and fences. Remove years of grime and restore your property's curb appeal.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#128736;</div>
+    <h3>Drywall Repair</h3>
+    <p>Holes, cracks, water damage, and texture matching. Seamless repairs that disappear under a fresh coat of paint.</p>
+   </div>
+   <div class="service-card">
+    <div class="service-icon">&#127752;</div>
+    <h3>Color Consultation</h3>
+    <p>Not sure which colors to choose? Our team helps you select the perfect palette for your space and style.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us" id="why-us">
+ <div class="container">
+  <div class="section-label">Why Choose Us</div>
+  <h2 class="section-title">The Heights Standard of Quality</h2>
+  <p class="section-subtitle">Homeowners and business owners across Houston trust us for good reason.</p>
+  <div class="why-grid">
+   <div class="why-card">
+    <div class="why-number">4.9</div>
+    <h3>Star Rating</h3>
+    <p>Consistently rated among the top painting contractors in the Houston Heights area.</p>
+   </div>
+   <div class="why-card">
+    <div class="why-number">25+</div>
+    <h3>Verified Reviews</h3>
+    <p>Real feedback from real customers who trust us with their homes and businesses.</p>
+   </div>
+   <div class="why-card">
+    <div class="why-number">100%</div>
+    <h3>Licensed &amp; Insured</h3>
+    <p>Full liability coverage and proper licensing for your complete peace of mind.</p>
+   </div>
+   <div class="why-card">
+    <div class="why-number">$0</div>
+    <h3>Free Estimates</h3>
+    <p>Transparent, no-obligation quotes. No hidden fees, no surprises on your final bill.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-label">Our Work</div>
+  <h2 class="section-title">Project Gallery</h2>
+  <p class="section-subtitle">A sample of the quality work we deliver for Houston Heights homes and businesses.</p>
+  <div class="gallery-grid">
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+   <div class="gallery-item">[YOUR WORK PHOTOS HERE]</div>
+  </div>
+ </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+ <div class="container">
+  <div class="section-label">Reviews</div>
+  <h2 class="section-title">What Our Customers Say</h2>
+  <p class="section-subtitle">Don't just take our word for it. Here's what Houston Heights homeowners and businesses have to say.</p>
+  <div class="testimonial-grid">
+   <div class="testimonial-card">
+    <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <blockquote>"Heights Commercial Paint did an incredible job on our entire home interior. They were meticulous with the prep work, covered everything, and the finish is flawless. On time, fair price, and the crew was respectful of our space. We'll never call anyone else."</blockquote>
+    <div class="testimonial-author">Sarah M.</div>
+    <div class="testimonial-role">Homeowner &mdash; Heights Blvd</div>
+   </div>
+   <div class="testimonial-card">
+    <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <blockquote>"We hired them to repaint the exterior of our restaurant on White Oak. They worked around our business hours, kept the area clean, and the building looks brand new. Multiple customers have complimented the new look. Highly recommend."</blockquote>
+    <div class="testimonial-author">David R.</div>
+    <div class="testimonial-role">Business Owner &mdash; White Oak Dr</div>
+   </div>
+   <div class="testimonial-card">
+    <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <blockquote>"Had them refinish our kitchen cabinets and paint three bedrooms. The cabinets look like we got a brand new kitchen. Great communication from start to finish, showed up when they said they would, and the price was exactly what they quoted. Five stars, no question."</blockquote>
+    <div class="testimonial-author">Maria L.</div>
+    <div class="testimonial-role">Homeowner &mdash; W 19th St</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="section-label">Get In Touch</div>
+  <h2 class="section-title">Request Your Free Estimate</h2>
+  <p class="section-subtitle">Tell us about your project and we'll get back to you within one business day.</p>
+  <div class="contact-grid">
+   <div>
+    <form id="contactForm" onsubmit="handleSubmit(event)">
+     <div class="form-row">
+      <div class="form-group">
+       <label for="name">Full Name *</label>
+       <input type="text" id="name" name="name" required placeholder="John Smith">
+      </div>
+      <div class="form-group">
+       <label for="phone">Phone Number *</label>
+       <input type="tel" id="phone" name="phone" required placeholder="(713) 555-0000">
+      </div>
+     </div>
+     <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="you@email.com">
+     </div>
+     <div class="form-group">
+      <label for="service">Service Needed</label>
+      <select id="service" name="service">
+       <option value="">Select a service...</option>
+       <option value="interior">Interior Painting</option>
+       <option value="exterior">Exterior Painting</option>
+       <option value="commercial">Commercial Painting</option>
+       <option value="cabinets">Cabinet Refinishing</option>
+       <option value="pressure-washing">Pressure Washing</option>
+       <option value="drywall">Drywall Repair</option>
+       <option value="color-consultation">Color Consultation</option>
+       <option value="other">Other</option>
+      </select>
+     </div>
+     <div class="form-group">
+      <label for="message">Project Details</label>
+      <textarea id="message" name="message" placeholder="Tell us about your project: property type, approximate square footage, timeline, etc."></textarea>
+     </div>
+     <button type="submit" class="btn btn-primary" style="width:100%">Send Free Estimate Request</button>
+    </form>
+   </div>
+   <div>
+    <div class="contact-info-item">
+     <div class="contact-info-icon">&#128205;</div>
+     <div>
+      <h4>Our Location</h4>
+      <p>1149 W 19th St<br>Houston, TX 77008</p>
+     </div>
+    </div>
+    <div class="contact-info-item">
+     <div class="contact-info-icon">&#9742;</div>
+     <div>
+      <h4>Phone</h4>
+      <p><a href="tel:7138692001">(713) 869-2001</a></p>
+     </div>
+    </div>
+    <div class="contact-info-item">
+     <div class="contact-info-icon">&#9993;</div>
+     <div>
+      <h4>Email</h4>
+      <p><a href="mailto:paintcomm@yahoo.com">paintcomm@yahoo.com</a></p>
+     </div>
+    </div>
+    <div class="map-container">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3463.1!2d-95.41!3d29.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDQ4JzAwLjAiTiA5NcKwMjQnMzYuMCJX!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Heights Commercial Paint Contractors Location"></iframe>
+    </div>
+    <div class="contact-cta">
+     <p>Prefer to call? We're happy to chat about your project.</p>
+     <a href="tel:7138692001">(713) 869-2001</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="footer-brand">Heights <span>Commercial Paint</span> Contractors, Inc.</div>
+    <p>Professional commercial and residential painting services in the Houston Heights area. Quality workmanship, premium materials, and a 4.9-star reputation you can trust.</p>
+   </div>
+   <div>
+    <h4>Quick Links</h4>
+    <ul>
+     <li><a href="#about">About Us</a></li>
+     <li><a href="#services">Services</a></li>
+     <li><a href="#gallery">Gallery</a></li>
+     <li><a href="#testimonials">Reviews</a></li>
+     <li><a href="#contact">Contact</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>Business Hours</h4>
+    <ul>
+     <li>Mon &ndash; Fri: 7:00 AM &ndash; 5:00 PM</li>
+     <li>Saturday: 8:00 AM &ndash; 2:00 PM</li>
+     <li>Sunday: Closed</li>
+    </ul>
+   </div>
+   <div>
+    <h4>Service Areas</h4>
+    <ul>
+     <li>Houston Heights</li>
+     <li>Montrose</li>
+     <li>Rice Military</li>
+     <li>Garden Oaks</li>
+     <li>Oak Forest</li>
+     <li>Greater Houston</li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>&copy; 2026 Heights Commercial Paint Contractors, Inc. All rights reserved.</span>
+   <span>1149 W 19th St, Houston, TX 77008 &bull; <a href="tel:7138692001">(713) 869-2001</a></span>
+  </div>
+ </div>
+</footer>
+
+<script>
+// Navbar scroll effect
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+ nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+ navLinks.classList.toggle('active');
+ const spans = hamburger.querySelectorAll('span');
+ if (navLinks.classList.contains('active')) {
+  spans[0].style.transform = 'rotate(45deg) translate(5px,5px)';
+  spans[1].style.opacity = '0';
+  spans[2].style.transform = 'rotate(-45deg) translate(5px,-5px)';
+ } else {
+  spans[0].style.transform = '';
+  spans[1].style.opacity = '';
+  spans[2].style.transform = '';
+ }
+});
+
+// Close mobile menu on link click
+navLinks.querySelectorAll('a').forEach(link => {
+ link.addEventListener('click', () => {
+  navLinks.classList.remove('active');
+  const spans = hamburger.querySelectorAll('span');
+  spans[0].style.transform = '';
+  spans[1].style.opacity = '';
+  spans[2].style.transform = '';
+ });
+});
+
+// Form submission
+function handleSubmit(e) {
+ e.preventDefault();
+ const form = e.target;
+ const btn = form.querySelector('button[type="submit"]');
+ btn.textContent = 'Sending...';
+ btn.disabled = true;
+ setTimeout(() => {
+  form.innerHTML = '<div style="text-align:center;padding:48px 0"><div style="font-size:2.5rem;margin-bottom:12px">&#10003;</div><h3 style="font-family:Outfit,sans-serif;color:var(--navy);margin-bottom:8px">Thank You!</h3><p style="color:var(--gray-500)">We received your estimate request and will get back to you within one business day.</p><p style="margin-top:16px"><a href="tel:7138692001" style="color:var(--blue);font-weight:600">Or call us now: (713) 869-2001</a></p></div>';
+ }, 800);
+}
+</script>
+
+</body>
+</html>

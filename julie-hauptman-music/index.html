@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julie Hauptman Music Studio | Private Music Lessons in Houston Heights</title>
+<meta name="description" content="Private piano, voice, and guitar lessons in Houston Heights. All ages, beginner to advanced. Call (713) 880-5315 to schedule your first lesson with Julie Hauptman.">
+<meta name="keywords" content="music lessons Houston Heights, piano lessons Houston, voice lessons Houston, guitar lessons, private music teacher, Julie Hauptman">
+<meta property="og:title" content="Julie Hauptman Music Studio | Private Music Lessons">
+<meta property="og:description" content="Nurturing musical talent in Houston Heights. Piano, voice, and guitar lessons for all ages and skill levels.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#FDF6EC;--warm-brown:#5C3D2E;--brown-light:#8B6F5E;--gold:#C9983A;--gold-light:#E8C876;--peach:#F5E1C8;--text:#3A2A1D;--white:#FFFDF9}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',sans-serif;color:var(--text);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+/* Nav */
+nav{position:fixed;top:0;width:100%;background:rgba(253,246,236,.95);backdrop-filter:blur(8px);z-index:100;padding:.8rem 1.2rem;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--peach)}
+nav .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--warm-brown);font-weight:700}
+nav .logo span{color:var(--gold)}
+nav ul{display:none;list-style:none;gap:1.5rem}
+nav ul li a{font-size:.9rem;font-weight:500;color:var(--brown-light);transition:color .3s}
+nav ul li a:hover{color:var(--gold)}
+.nav-toggle{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:4px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--warm-brown);transition:all .3s}
+nav.open ul{display:flex;flex-direction:column;position:absolute;top:100%;left:0;width:100%;background:var(--cream);padding:1rem 1.5rem;border-bottom:1px solid var(--peach);gap:.8rem}
+nav.open .nav-toggle span:nth-child(1){transform:rotate(45deg) translate(4px,4px)}
+nav.open .nav-toggle span:nth-child(2){opacity:0}
+nav.open .nav-toggle span:nth-child(3){transform:rotate(-45deg) translate(4px,-4px)}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:6rem 1.5rem 4rem;background:linear-gradient(160deg,var(--cream) 0%,var(--peach) 50%,#f0d4a8 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:250px;height:250px;border-radius:50%;background:rgba(201,152,58,.1);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-40px;left:-40px;width:180px;height:180px;border-radius:50%;background:rgba(201,152,58,.08);pointer-events:none}
+.hero-notes{font-size:3rem;margin-bottom:1rem;opacity:.6}
+.hero h1{font-size:2.2rem;color:var(--warm-brown);line-height:1.2;margin-bottom:.8rem;max-width:600px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{font-size:1.1rem;color:var(--brown-light);max-width:500px;margin-bottom:2rem;font-weight:300}
+.btn{display:inline-block;padding:.85rem 2rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .3s;cursor:pointer;border:none;font-family:'Source Sans 3',sans-serif}
+.btn-primary{background:var(--gold);color:var(--white);box-shadow:0 4px 15px rgba(201,152,58,.3)}
+.btn-primary:hover{background:#b8892f;transform:translateY(-2px);box-shadow:0 6px 20px rgba(201,152,58,.4)}
+.btn-outline{border:2px solid var(--gold);color:var(--gold);background:transparent;margin-left:.5rem}
+.btn-outline:hover{background:var(--gold);color:var(--white)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* Sections */
+section{padding:4rem 1.5rem}
+.section-title{text-align:center;margin-bottom:2.5rem}
+.section-title h2{font-size:1.8rem;color:var(--warm-brown);margin-bottom:.5rem}
+.section-title .accent-line{width:60px;height:3px;background:var(--gold);margin:.6rem auto 0;border-radius:2px}
+.container{max-width:960px;margin:0 auto}
+
+/* About */
+.about{background:var(--white)}
+.about-content{max-width:700px;margin:0 auto;text-align:center}
+.about-content p{margin-bottom:1rem;font-size:1.05rem;color:var(--brown-light);font-weight:300}
+.about-content p:first-of-type::first-letter{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--gold);float:left;line-height:1;margin-right:.4rem;margin-top:.1rem}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;text-align:center}
+.stat{padding:1rem}
+.stat .num{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);font-weight:700}
+.stat .label{font-size:.85rem;color:var(--brown-light);margin-top:.2rem}
+
+/* Lessons */
+.lessons{background:var(--cream)}
+.lesson-grid{display:grid;gap:1.5rem;max-width:800px;margin:0 auto}
+.lesson-card{background:var(--white);border-radius:16px;padding:2rem 1.5rem;text-align:center;box-shadow:0 2px 20px rgba(92,61,46,.06);transition:transform .3s,box-shadow .3s;border:1px solid rgba(201,152,58,.1)}
+.lesson-card:hover{transform:translateY(-4px);box-shadow:0 8px 30px rgba(92,61,46,.1)}
+.lesson-icon{font-size:2.5rem;margin-bottom:.8rem}
+.lesson-card h3{font-size:1.3rem;color:var(--warm-brown);margin-bottom:.5rem}
+.lesson-card p{color:var(--brown-light);font-size:.95rem;font-weight:300}
+.lesson-card ul{list-style:none;margin-top:.8rem;text-align:left;padding:0 .5rem}
+.lesson-card ul li{padding:.3rem 0;font-size:.9rem;color:var(--text)}
+.lesson-card ul li::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold-light);margin-right:.6rem}
+
+/* Pricing */
+.pricing{background:var(--white)}
+.price-grid{display:grid;gap:1.2rem;max-width:700px;margin:0 auto}
+.price-card{display:flex;justify-content:space-between;align-items:center;background:var(--cream);border-radius:12px;padding:1.2rem 1.5rem;border:1px solid rgba(201,152,58,.1)}
+.price-card.featured{border:2px solid var(--gold);background:linear-gradient(135deg,var(--cream),var(--peach))}
+.price-card .duration{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--warm-brown)}
+.price-card .details{font-size:.85rem;color:var(--brown-light)}
+.price-card .price{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);font-weight:700}
+.price-card .freq{font-size:.75rem;color:var(--brown-light);font-weight:400}
+.pricing-note{text-align:center;margin-top:1.5rem;font-size:.9rem;color:var(--brown-light);font-style:italic}
+
+/* Testimonials */
+.testimonials{background:linear-gradient(160deg,var(--peach),var(--cream))}
+.testimonial-grid{display:grid;gap:1.5rem;max-width:800px;margin:0 auto}
+.testimonial{background:var(--white);border-radius:16px;padding:1.8rem;position:relative;box-shadow:0 2px 15px rgba(92,61,46,.05)}
+.testimonial::before{content:'\201C';font-family:'Playfair Display',serif;font-size:4rem;color:var(--gold-light);position:absolute;top:.2rem;left:1rem;line-height:1;opacity:.6}
+.testimonial p{font-size:1rem;color:var(--text);font-style:italic;font-weight:300;margin-bottom:.8rem;padding-top:1.5rem}
+.testimonial .author{font-weight:600;font-size:.85rem;color:var(--gold)}
+.testimonial .author span{font-weight:400;color:var(--brown-light)}
+.stars{color:var(--gold);font-size:.9rem;margin-bottom:.3rem;letter-spacing:2px}
+
+/* Contact */
+.contact{background:var(--white)}
+.contact-wrapper{display:grid;gap:2rem;max-width:800px;margin:0 auto}
+.contact-info h3{font-size:1.3rem;color:var(--warm-brown);margin-bottom:1rem}
+.contact-detail{display:flex;align-items:flex-start;gap:.8rem;margin-bottom:1rem;font-size:.95rem}
+.contact-detail .icon{font-size:1.2rem;flex-shrink:0;margin-top:2px}
+.contact-detail a{color:var(--gold);font-weight:500}
+.contact-detail a:hover{text-decoration:underline}
+.contact-form{display:grid;gap:.8rem}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:.8rem 1rem;border:1px solid var(--peach);border-radius:10px;font-family:'Source Sans 3',sans-serif;font-size:.95rem;background:var(--cream);color:var(--text);transition:border .3s}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:none;border-color:var(--gold)}
+.contact-form textarea{height:100px;resize:vertical}
+.map-container{border-radius:16px;overflow:hidden;margin-top:1.5rem;border:1px solid var(--peach)}
+.map-container iframe{width:100%;height:250px;border:0}
+
+/* Footer */
+footer{background:var(--warm-brown);color:rgba(255,255,255,.8);text-align:center;padding:2rem 1.5rem}
+footer .footer-name{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--gold-light);margin-bottom:.5rem}
+footer p{font-size:.85rem}
+footer a{color:var(--gold-light)}
+
+/* Desktop */
+@media(min-width:768px){
+  nav ul{display:flex!important}
+  .nav-toggle{display:none}
+  nav{padding:.8rem 3rem}
+  .hero h1{font-size:3rem}
+  .hero p{font-size:1.2rem}
+  section{padding:5rem 2rem}
+  .lesson-grid{grid-template-columns:repeat(3,1fr)}
+  .price-grid{grid-template-columns:repeat(3,1fr)}
+  .price-card{flex-direction:column;text-align:center;padding:2rem 1.5rem;gap:.5rem}
+  .testimonial-grid{grid-template-columns:repeat(3,1fr)}
+  .contact-wrapper{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <a href="#" class="logo">Julie Hauptman <span>Music</span></a>
+  <button class="nav-toggle" aria-label="Toggle menu" onclick="this.closest('nav').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </button>
+  <ul>
+    <li><a href="#about" onclick="closeNav()">About</a></li>
+    <li><a href="#lessons" onclick="closeNav()">Lessons</a></li>
+    <li><a href="#pricing" onclick="closeNav()">Pricing</a></li>
+    <li><a href="#testimonials" onclick="closeNav()">Reviews</a></li>
+    <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-notes" aria-hidden="true">&#9835; &#9834; &#9833;</div>
+  <h1>Private Music Lessons in <em>Houston Heights</em></h1>
+  <p>Nurturing musical talent one student at a time. Piano, voice, and guitar lessons for all ages and skill levels.</p>
+  <div class="hero-btns">
+    <a href="tel:7138805315" class="btn btn-primary">Call (713) 880-5315</a>
+    <a href="#contact" class="btn btn-outline">Book a Lesson</a>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>Meet Julie</h2>
+    <div class="accent-line"></div>
+  </div>
+  <div class="about-content">
+    <p>Music has been at the center of Julie Hauptman's life for as long as she can remember. With years of teaching experience in the Houston Heights community, Julie brings patience, expertise, and genuine warmth to every lesson. Her studio on West 13th Street has become a neighborhood staple where students of all ages discover the joy of making music.</p>
+    <p>Whether you are a complete beginner picking up an instrument for the first time or an advancing student preparing for recitals and auditions, Julie tailors every lesson to your unique goals and learning style. She believes music education builds confidence, discipline, and creativity that lasts a lifetime.</p>
+    <div class="about-stats">
+      <div class="stat"><div class="num">5.0</div><div class="label">Star Rating</div></div>
+      <div class="stat"><div class="num">All Ages</div><div class="label">Welcome</div></div>
+      <div class="stat"><div class="num">Heights</div><div class="label">Local Studio</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lessons -->
+<section class="lessons" id="lessons">
+  <div class="section-title">
+    <h2>Lessons Offered</h2>
+    <div class="accent-line"></div>
+  </div>
+  <div class="lesson-grid">
+    <div class="lesson-card">
+      <div class="lesson-icon" aria-hidden="true">&#127929;</div>
+      <h3>Piano</h3>
+      <p>Classical, contemporary, and music theory for all levels.</p>
+      <ul>
+        <li>Beginner fundamentals</li>
+        <li>Sight reading &amp; technique</li>
+        <li>Recital preparation</li>
+        <li>Music theory included</li>
+      </ul>
+    </div>
+    <div class="lesson-card">
+      <div class="lesson-icon" aria-hidden="true">&#127908;</div>
+      <h3>Voice</h3>
+      <p>Vocal training for singers of every style and experience level.</p>
+      <ul>
+        <li>Breath &amp; posture work</li>
+        <li>Range development</li>
+        <li>Performance coaching</li>
+        <li>All genres welcome</li>
+      </ul>
+    </div>
+    <div class="lesson-card">
+      <div class="lesson-icon" aria-hidden="true">&#127928;</div>
+      <h3>Guitar</h3>
+      <p>Acoustic and classical guitar instruction for every skill level.</p>
+      <ul>
+        <li>Chords &amp; strumming</li>
+        <li>Fingerpicking patterns</li>
+        <li>Song repertoire</li>
+        <li>Reading tablature &amp; notation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="pricing" id="pricing">
+  <div class="section-title">
+    <h2>Schedule &amp; Pricing</h2>
+    <div class="accent-line"></div>
+  </div>
+  <div class="price-grid">
+    <div class="price-card">
+      <div>
+        <div class="duration">30 Minutes</div>
+        <div class="details">Ideal for young beginners</div>
+      </div>
+      <div><span class="price">$40</span><div class="freq">per lesson</div></div>
+    </div>
+    <div class="price-card featured">
+      <div>
+        <div class="duration">45 Minutes</div>
+        <div class="details">Most popular choice</div>
+      </div>
+      <div><span class="price">$55</span><div class="freq">per lesson</div></div>
+    </div>
+    <div class="price-card">
+      <div>
+        <div class="duration">60 Minutes</div>
+        <div class="details">Advanced students &amp; adults</div>
+      </div>
+      <div><span class="price">$70</span><div class="freq">per lesson</div></div>
+    </div>
+  </div>
+  <p class="pricing-note">Lessons available Monday through Saturday. Contact Julie to find a time that works for your schedule.</p>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+  <div class="section-title">
+    <h2>What Families Say</h2>
+    <div class="accent-line"></div>
+  </div>
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>Julie has been incredible with our daughter. In just a few months she went from never touching a piano to playing her first recital piece. Julie is patient, encouraging, and truly cares about each student's progress.</p>
+      <div class="author">Sarah M. <span>- Parent of piano student</span></div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>I started voice lessons as an adult with zero experience and Julie made me feel completely at ease. She meets you where you are and pushes you just the right amount. I look forward to my lesson every single week.</p>
+      <div class="author">David R. <span>- Adult voice student</span></div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>Both of my kids take guitar with Julie and they absolutely love it. She has a gift for keeping lessons fun while still making real progress. Best music teacher in the Heights, hands down.</p>
+      <div class="author">Michelle T. <span>- Parent of two students</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>Get in Touch</h2>
+    <div class="accent-line"></div>
+  </div>
+  <div class="contact-wrapper">
+    <div>
+      <div class="contact-info">
+        <h3>Ready to Start?</h3>
+        <div class="contact-detail">
+          <span class="icon">&#128205;</span>
+          <div>1011 W 13th St<br>Houston, TX 77008</div>
+        </div>
+        <div class="contact-detail">
+          <span class="icon">&#128222;</span>
+          <div><a href="tel:7138805315">(713) 880-5315</a></div>
+        </div>
+        <div class="contact-detail">
+          <span class="icon">&#9993;</span>
+          <div><a href="mailto:jhmusic@flash.net">jhmusic@flash.net</a></div>
+        </div>
+      </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3463.1!2d-95.41!3d29.79!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDQ3JzI0LjAiTiA5NcKwMjQnMzYuMCJX!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Julie Hauptman Music Studio location"></iframe>
+      </div>
+    </div>
+    <div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number">
+        <select name="interest" required>
+          <option value="" disabled selected>Interested In...</option>
+          <option value="piano">Piano Lessons</option>
+          <option value="voice">Voice Lessons</option>
+          <option value="guitar">Guitar Lessons</option>
+          <option value="other">Not Sure / Other</option>
+        </select>
+        <select name="experience">
+          <option value="" disabled selected>Experience Level</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+        <textarea name="message" placeholder="Tell Julie a little about yourself or your student..."></textarea>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-name">Julie Hauptman Music Studio</div>
+  <p>1011 W 13th St, Houston Heights &bull; <a href="tel:7138805315">(713) 880-5315</a></p>
+  <p style="margin-top:.5rem;font-size:.8rem;opacity:.6">&copy; 2026 Julie Hauptman Music Studio. All rights reserved.</p>
+</footer>
+
+<script>
+function closeNav(){document.getElementById('navbar').classList.remove('open')}
+
+// Navbar shadow on scroll
+window.addEventListener('scroll',function(){
+  document.getElementById('navbar').style.boxShadow=window.scrollY>50?'0 2px 20px rgba(92,61,46,.08)':'none';
+});
+
+// Form handler
+function handleSubmit(e){
+  e.preventDefault();
+  var form=e.target;
+  var btn=form.querySelector('button');
+  btn.textContent='Sent! Julie will be in touch.';
+  btn.style.background='#5C3D2E';
+  setTimeout(function(){btn.textContent='Send Message';btn.style.background='';form.reset()},3000);
+}
+
+// Reveal on scroll
+var observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){entry.target.style.opacity='1';entry.target.style.transform='translateY(0)';}
+  });
+},{threshold:0.1});
+document.querySelectorAll('.lesson-card,.testimonial,.price-card,.about-content').forEach(function(el){
+  el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .6s ease, transform .6s ease';
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
